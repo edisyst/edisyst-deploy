@@ -2,7 +2,7 @@
 
 Schema del flusso di deploy che uso per le mie applicazioni Laravel: dal push su GitHub all'applicazione online su un VPS gestito con Coolify, esposta tramite Cloudflare Tunnel.
 
-Il caso reale da cui è ricavata è **iron-gym**, un gestionale per palestre il cui codice applicativo non è pubblico. Qui ci sono soltanto i file che riguardano il rilascio, con nomi, domini e valori sostituiti da segnaposto. Non è un progetto da clonare ed eseguire: è la descrizione, con i file veri alla mano, di come porto online un'applicazione.
+I casi reali da cui è ricavata sono **iron-gym** e **scuola-guida**, due gestionali il cui codice applicativo non è pubblico. Qui ci sono soltanto i file che riguardano il rilascio, con nomi, domini e valori sostituiti da segnaposto. Non è un progetto da clonare ed eseguire: è la descrizione, con i file veri alla mano, di come porto online un'applicazione.
 
 ## Il flusso
 
